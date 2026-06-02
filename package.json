@@ -1,0 +1,25 @@
+{
+    "name": "reactive",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "start": "webpack serve"
+    },
+    "devDependencies": {
+        "css-loader": "^7.1.4",
+        "eslint": "^10.4.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.5",
+        "html-webpack-plugin": "^5.6.7",
+        "prettier": "^3.8.3",
+        "style-loader": "^4.0.0",
+        "webpack": "^5.107.1",
+        "webpack-cli": "^7.0.2",
+        "webpack-dev-server": "^5.2.4"
+    },
+    "dependencies": {}
+}
